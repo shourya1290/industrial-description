@@ -1,0 +1,255 @@
+<?xml version="1.0" ?>
+<robot name="INDUSTRIAL" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:include filename="$(find INDUSTRIAL_description)/urdf/materials.xacro" />
+<xacro:include filename="$(find INDUSTRIAL_description)/urdf/INDUSTRIAL.trans" />
+<xacro:include filename="$(find INDUSTRIAL_description)/urdf/INDUSTRIAL.gazebo" />
+<link name="base_link">
+  <inertial>
+    <origin xyz="-1.123574535556783 0.038706912119541345 1.8985745355534973" rpy="0 0 0"/>
+    <mass value="45.321188679402105"/>
+    <inertia ixx="0.286657" iyy="0.523413" izz="0.286657" ixy="-0.000324" iyz="0.000324" ixz="-0.006277"/>
+  </inertial>
+  <visual>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0 0 0" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/base_link.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW_1_1">
+  <inertial>
+    <origin xyz="-0.05896879927123533 0.08475777067441666 0.004314979095809468" rpy="0 0 0"/>
+    <mass value="18.713803504696568"/>
+    <inertia ixx="0.097301" iyy="0.132085" izz="0.193324" ixy="0.07403" iyz="-0.004855" ixz="0.005451"/>
+  </inertial>
+  <visual>
+    <origin xyz="1.125 -0.084 -1.9" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="1.125 -0.084 -1.9" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW_1_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW2_1">
+  <inertial>
+    <origin xyz="0.12732528789001463 0.08321646041429581 -0.01652316211436866" rpy="0 0 0"/>
+    <mass value="7.866307847163082"/>
+    <inertia ixx="0.052871" iyy="0.095168" izz="0.145873" ixy="-0.065825" iyz="0.000759" ixz="0.000758"/>
+  </inertial>
+  <visual>
+    <origin xyz="1.27513 -0.244 -1.881001" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="1.27513 -0.244 -1.881001" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW2_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW3_1">
+  <inertial>
+    <origin xyz="0.08941656158120581 -0.02077610514613526 0.046024261019846247" rpy="0 0 0"/>
+    <mass value="13.524126701157952"/>
+    <inertia ixx="0.021685" iyy="0.16612" izz="0.174694" ixy="-0.028925" iyz="0.000825" ixz="-0.0007"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.993082 -0.452506 -1.87912" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.993082 -0.452506 -1.87912" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW3_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW4_2">
+  <inertial>
+    <origin xyz="0.08723988423449769 0.019986824707351913 -0.0005813746520175744" rpy="0 0 0"/>
+    <mass value="4.56008196941927"/>
+    <inertia ixx="0.004805" iyy="0.011669" izz="0.010869" ixy="-0.001661" iyz="-6.4e-05" ixz="5.8e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.6747 -0.47921 -1.924998" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW4_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.6747 -0.47921 -1.924998" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW4_2.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW5_1">
+  <inertial>
+    <origin xyz="-0.26325264737100684 -0.6880835079783446 -0.7233286381010244" rpy="0 0 0"/>
+    <mass value="2.5819394660287625"/>
+    <inertia ixx="0.00234" iyy="0.002189" izz="0.002705" ixy="0.000407" iyz="1.6e-05" ixz="-1.2e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.240715 -1.150508 -2.650887" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW5_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.240715 -1.150508 -2.650887" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW5_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW6_1">
+  <inertial>
+    <origin xyz="0.15214919914350328 -0.011755561678087334 -0.35830219173094435" rpy="0 0 0"/>
+    <mass value="0.9023543056250505"/>
+    <inertia ixx="0.231762" iyy="0.267682" izz="0.036392" ixy="-0.000236" iyz="0.000508" ixz="0.091256"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.481718 -0.435735 -1.929258" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW6_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.481718 -0.435735 -1.929258" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW6_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW7_3">
+  <inertial>
+    <origin xyz="0.03477737671840625 -0.05128913316858791 0.01406011764668369" rpy="0 0 0"/>
+    <mass value="0.34422355505574315"/>
+    <inertia ixx="0.000363" iyy="0.000133" izz="0.000467" ixy="0.000171" iyz="4e-05" ixz="-1.7e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.492802 -0.38379 -1.931939" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW7_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.492802 -0.38379 -1.931939" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW7_3.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<link name="JAW7_1">
+  <inertial>
+    <origin xyz="0.03208929165875879 -0.05252014520615783 -0.003799612105853001" rpy="0 0 0"/>
+    <mass value="0.34422355505574315"/>
+    <inertia ixx="0.000301" iyy="0.000192" izz="0.000469" ixy="0.0002" iyz="2.5e-05" ixz="-1.4e-05"/>
+  </inertial>
+  <visual>
+    <origin xyz="0.428564 -0.437229 -1.930097" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW7_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+    <material name="silver"/>
+  </visual>
+  <collision>
+    <origin xyz="0.428564 -0.437229 -1.930097" rpy="0 0 0"/>
+    <geometry>
+      <mesh filename="package://INDUSTRIAL_description/meshes/JAW7_1.stl" scale="0.001 0.001 0.001"/>
+    </geometry>
+  </collision>
+</link>
+
+<joint name="Revolute 1" type="continuous">
+  <origin xyz="-1.125 0.084 1.9" rpy="0 0 0"/>
+  <parent link="base_link"/>
+  <child link="JAW_1_1"/>
+  <axis xyz="0.0 -1.0 0.0"/>
+</joint>
+
+<joint name="Revolute 2" type="revolute">
+  <origin xyz="-0.15013 0.16 -0.018999" rpy="0 0 0"/>
+  <parent link="JAW_1_1"/>
+  <child link="JAW2_1"/>
+  <axis xyz="0.006667 -0.0 0.999978"/>
+  <limit upper="0.0" lower="-3.141593" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 3" type="continuous">
+  <origin xyz="0.282048 0.208506 -0.001881" rpy="0 0 0"/>
+  <parent link="JAW2_1"/>
+  <child link="JAW3_1"/>
+  <axis xyz="-0.006667 0.0 -0.999978"/>
+</joint>
+
+<joint name="Revolute 4" type="continuous">
+  <origin xyz="0.318382 0.026704 0.045878" rpy="0 0 0"/>
+  <parent link="JAW3_1"/>
+  <child link="JAW4_2"/>
+  <axis xyz="0.974725 0.223316 -0.006499"/>
+</joint>
+
+<joint name="Revolute 5" type="continuous">
+  <origin xyz="0.433985 0.671298 0.725889" rpy="0 0 0"/>
+  <parent link="JAW4_2"/>
+  <child link="JAW5_1"/>
+  <axis xyz="-0.007808 0.063122 0.997975"/>
+</joint>
+
+<joint name="Revolute 6" type="continuous">
+  <origin xyz="-0.241003 -0.714773 -0.721629" rpy="0 0 0"/>
+  <parent link="JAW5_1"/>
+  <child link="JAW6_1"/>
+  <axis xyz="-0.639522 0.766908 -0.05351"/>
+</joint>
+
+<joint name="Revolute 7" type="revolute">
+  <origin xyz="-0.011084 -0.051945 0.002681" rpy="0 0 0"/>
+  <parent link="JAW6_1"/>
+  <child link="JAW7_3"/>
+  <axis xyz="-0.148612 -0.191618 -0.970153"/>
+  <limit upper="1.047198" lower="-0.349066" effort="100" velocity="100"/>
+</joint>
+
+<joint name="Revolute 8" type="revolute">
+  <origin xyz="0.053154 0.001494 0.000839" rpy="0 0 0"/>
+  <parent link="JAW6_1"/>
+  <child link="JAW7_1"/>
+  <axis xyz="0.148612 0.191618 0.970153"/>
+  <limit upper="1.937315" lower="0.436332" effort="100" velocity="100"/>
+</joint>
+
+</robot>

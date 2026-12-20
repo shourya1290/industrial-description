@@ -1,0 +1,18 @@
+cmake_minimum_required(VERSION 3.16)
+project(industrial_description)
+
+find_package(ament_cmake REQUIRED)
+
+install(
+  DIRECTORY config launch meshes rviz urdf
+  DESTINATION share/${PROJECT_NAME}
+)
+
+if(BUILD_TESTING)
+  find_package(ament_lint_auto REQUIRED)
+  find_package(launch_testing_ament_cmake REQUIRED)
+  ament_lint_auto_find_test_dependencies()
+  add_launch_test(test/test_industrial_launch.py)
+endif()
+
+ament_package()

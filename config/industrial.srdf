@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot name="industrial_pick_place">
+  <group name="arm">
+    <chain base_link="base_link" tip_link="JAW6_1"/>
+  </group>
+
+  <group name="gripper">
+    <joint name="gripper_left_joint"/>
+    <joint name="gripper_right_joint"/>
+  </group>
+
+  <group_state name="home" group="arm">
+    <joint name="joint_1" value="0.0"/>
+    <joint name="joint_2" value="-0.7"/>
+    <joint name="joint_3" value="0.5"/>
+    <joint name="joint_4" value="0.0"/>
+    <joint name="joint_5" value="0.2"/>
+    <joint name="joint_6" value="0.0"/>
+  </group_state>
+
+  <group_state name="pick_ready" group="arm">
+    <joint name="joint_1" value="0.4"/>
+    <joint name="joint_2" value="-1.1"/>
+    <joint name="joint_3" value="0.8"/>
+    <joint name="joint_4" value="0.0"/>
+    <joint name="joint_5" value="0.3"/>
+    <joint name="joint_6" value="0.0"/>
+  </group_state>
+
+  <group_state name="place_ready" group="arm">
+    <joint name="joint_1" value="-0.4"/>
+    <joint name="joint_2" value="-1.0"/>
+    <joint name="joint_3" value="0.7"/>
+    <joint name="joint_4" value="0.0"/>
+    <joint name="joint_5" value="0.3"/>
+    <joint name="joint_6" value="0.0"/>
+  </group_state>
+
+  <end_effector name="parallel_jaw" parent_link="JAW6_1" group="gripper"/>
+
+  <disable_collisions link1="base_link" link2="JAW_1_1" reason="Adjacent"/>
+  <disable_collisions link1="JAW_1_1" link2="JAW2_1" reason="Adjacent"/>
+  <disable_collisions link1="JAW2_1" link2="JAW3_1" reason="Adjacent"/>
+  <disable_collisions link1="JAW3_1" link2="JAW4_2" reason="Adjacent"/>
+  <disable_collisions link1="JAW4_2" link2="JAW5_1" reason="Adjacent"/>
+  <disable_collisions link1="JAW5_1" link2="JAW6_1" reason="Adjacent"/>
+  <disable_collisions link1="JAW6_1" link2="JAW7_3" reason="Adjacent"/>
+  <disable_collisions link1="JAW6_1" link2="JAW7_1" reason="Adjacent"/>
+  <disable_collisions link1="JAW7_3" link2="JAW7_1" reason="Default"/>
+</robot>
